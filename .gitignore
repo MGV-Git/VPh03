@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.Python
+
+# Virtual environments
+venv/
+.venv/
+
+# Build/test/cache
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+dist/
+build/
+*.egg-info/
+
+# IDE/editor
+.idea/
+.vscode/
+.cursor/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local runtime data
+data/
+*.sqlite3
+*.sqlite3-journal
+
+# Secrets and credentials
+.env
+*.pem
+*.key
+*.p12
+
+# Project-specific secrets
+credentials/
+google_oauth_token*.json
+crm_google_gui_settings.json

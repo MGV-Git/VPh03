@@ -1,0 +1,21 @@
+services:
+  api:
+    build:
+      context: .
+      dockerfile: docker/backend.Dockerfile
+    container_name: vph03-crm-api
+    ports:
+      - "8000:8000"
+    volumes:
+      # код с хоста — правки без пересборки образа
+      - ./backend:/app/backend
+      # SQLite и прочее хранилище
+      - ./data:/app/data
+    env_file:
+      - .env
+    environment:
+      CRM_DB_PATH: /app/data/crm.sqlite3
+      # необязательно: dotenv может подхватить из смонтированного .env при необходимости
+    working_dir: /app
+    stdin_open: true
+    tty: true

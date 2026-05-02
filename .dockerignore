@@ -1,0 +1,9 @@
+venv
+.venv
+__pycache__
+*.pyc
+.git
+.idea
+.cursor
+*.sqlite3-journal
+agent-transcripts
